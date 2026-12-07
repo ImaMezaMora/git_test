@@ -1,0 +1,22 @@
+/* Esto es un comentario en CSS */
+
+body {
+    background-color: #2b2b2b; /* Fondo gris oscuro */
+    color: white; /* Texto blanco */
+    font-family: Arial, sans-serif; /* Tipo de letra */
+}
+
+h1 {
+    color: #ff79c6; /* Color rosa */
+    text-align: center; /* Centrar el texto */
+}
+
+p {
+    font-size: 18px; /* Tamaño de la letra */
+}
+
+.destacado {
+    background-color: #44475a; /* Fondo para este párrafo */
+    padding: 10px; /* Espacio interno */
+    border-radius: 5px; /* Bordes redondeados */
+}
