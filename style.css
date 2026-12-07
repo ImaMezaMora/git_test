@@ -1,13 +1,13 @@
 /* Esto es un comentario en CSS */
 
 body {
-    background-color: #040133; /* Fondo gris oscuro */
+    background-color: #235bf5a4; /* Fondo gris oscuro */
     color: white; /* Texto blanco */
     font-family: Arial, sans-serif; /* Tipo de letra */
 }
 
 h1 {
-    color: hsl(194, 93%, 42%); /* Color rosa */
+    color: hsl(194, 91%, 23%); /* Color rosa */
     text-align: center; /* Centrar el texto */
         margin-top: 40px;        /* Espacio por fuera arriba */
     margin-bottom: 50px;   
@@ -33,4 +33,95 @@ img {
     border-radius: 10px; /* Bordes redondeados por si quieres estilo */
     display: block;      /* Hace que la imagen se comporte como un bloque (opcional, para alinearla) */
     margin: 0 auto;      /* Centra la imagen en la pantalla */
+}
+
+/* Estilo base del botón estilo Frutiger Aero */
+button {
+    /* 1. Gradiente para simular el cristal (de arriba a abajo) */
+    background: linear-gradient(to bottom, #5ebdf3 0%, #2a8cdb 50%, #1077ca 51%, #3a9cf0 100%);
+    
+    /* 2. Texto blanco y tamaño */
+    color: white;
+    font-size: 24px; /* Letra grande como en la imagen */
+    font-family: Arial, sans-serif;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); /* Sombra en el texto para que resalte */
+    
+    /* 3. Forma de píldora (bordes muy redondeados) */
+    border-radius: 50px;
+    
+    /* 4. Borde exterior brillante y borde interior sutil */
+    border: 2px solid #80d4ff; 
+    
+    /* 5. Espaciado interno para que se vea amplio */
+    padding: 20px 80px; 
+    
+    /* 6. Sombras para darle volumen (la magia del 3D) */
+    box-shadow: 
+        0 10px 15px rgba(0, 0, 0, 0.2), /* Sombra hacia abajo */
+        inset 0 1px 0 rgba(255, 255, 255, 0.8), /* Luz brillante arriba (efecto cristal) */
+        inset 0 -5px 10px rgba(0, 0, 0, 0.2); /* Sombra interna abajo */
+    
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 20px;
+}
+
+/* Efecto al pasar el ratón (se aclara un poco) */
+button:hover {
+    background: linear-gradient(to bottom, #7bd1ff 0%, #3b9dea 50%, #1a86d8 51%, #4ab0ff 100%);
+    transform: scale(1.05); /* El botón crece un 5% de tamaño */
+}
+
+    .aero-blanco {
+    background: linear-gradient(to bottom, #ffffff 0%, #f0f0f0 50%, #e0e0e0 51%, #ffffff 100%);
+    color: #333; /* Texto oscuro */
+    border: 2px solid #80d4ff; /* El mismo borde azul */
+    text-shadow: none; /* Quitamos la sombra del texto */
+    box-shadow: 
+        0 10px 15px rgba(0, 0, 0, 0.1), 
+        inset 0 1px 0 rgba(255, 255, 255, 1), 
+        inset 0 -5px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor-flex {
+    display: flex; /* ¡La propiedad mágica! */
+    background-color: #282a36;
+    padding: 10px;
+    margin-top: 10%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.caja {
+    background: linear-gradient(to bottom, #5ebdf3 0%, #2a8cdb 50%, #1077ca 51%, #3a9cf0 100%);
+    color: white;
+    font-size: 24px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    
+    /* Tamaño fijo para que sean cuadrados perfectos */
+    width: 100px;
+    height: 100px;
+    padding: 0; /* Los botones traen padding por defecto, esto lo resetea */
+    
+    border-radius: 10px;
+    border: 2px solid #80d4ff;
+    
+    /* Flexbox para centrar el número */
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+    box-shadow: 
+        0 10px 15px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8),
+        inset 0 -5px 10px rgba(0, 0, 0, 0.2);
+    
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.caja:hover {
+    transform: scale(1.1);
 }
