@@ -1,14 +1,19 @@
 /* Esto es un comentario en CSS */
 
 body {
-    background-color: #2b2b2b; /* Fondo gris oscuro */
+    background-color: #040133; /* Fondo gris oscuro */
     color: white; /* Texto blanco */
     font-family: Arial, sans-serif; /* Tipo de letra */
 }
 
 h1 {
-    color: #ff79c6; /* Color rosa */
+    color: hsl(194, 93%, 42%); /* Color rosa */
     text-align: center; /* Centrar el texto */
+        margin-top: 80px;        /* Espacio por fuera arriba */
+    margin-bottom: 50px;   
+    padding: 10px;  /* Espacio por fuera abajo */
+    border: 10px solid yellow; /* Un borde amarillo de 3 pixeles */
+    border-radius: 10px;     /* Bordes redondeados */
 }
 
 p {
