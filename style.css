@@ -9,9 +9,9 @@ body {
 h1 {
     color: hsl(194, 93%, 42%); /* Color rosa */
     text-align: center; /* Centrar el texto */
-        margin-top: 80px;        /* Espacio por fuera arriba */
+        margin-top: 40px;        /* Espacio por fuera arriba */
     margin-bottom: 50px;   
-    padding: 10px;  /* Espacio por fuera abajo */
+    padding: 50px;  /* Espacio por fuera abajo */
     border: 10px solid yellow; /* Un borde amarillo de 3 pixeles */
     border-radius: 10px;     /* Bordes redondeados */
 }
@@ -24,4 +24,13 @@ p {
     background-color: #44475a; /* Fondo para este párrafo */
     padding: 10px; /* Espacio interno */
     border-radius: 5px; /* Bordes redondeados */
+    text-align: center
+}
+
+img {
+    width: 300px;       /* Ancho de 300 píxeles */
+    height: auto;       /* La altura se ajusta sola para no deformar la imagen */
+    border-radius: 10px; /* Bordes redondeados por si quieres estilo */
+    display: block;      /* Hace que la imagen se comporte como un bloque (opcional, para alinearla) */
+    margin: 0 auto;      /* Centra la imagen en la pantalla */
 }
