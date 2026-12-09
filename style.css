@@ -125,3 +125,23 @@ button:hover {
 .caja:hover {
     transform: scale(1.1);
 }
+
+.menu-navegacion {
+    display: flex;
+    justify-content: space-between; /* Distribuye el espacio equitativamente */
+    background-color: #282a36;
+    padding: 20px;
+    border-bottom: 3px solid #ff79c6; /* Una línea rosa abajo */
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    color: #ff79c6; /* Cambia a rosa al pasar el ratón */
+}
