@@ -171,3 +171,19 @@ button:hover {
 .contenedor-principal h2 {
     color: #ff79c6;
 }
+
+.grid-ejemplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Tres columnas iguales */
+    gap: 10px; /* Espacio entre las celdas */
+    margin: 50px;
+}
+
+.item-grid {
+    background-color: #8be9fd;
+    color: #282a36;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
