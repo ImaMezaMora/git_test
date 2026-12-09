@@ -145,3 +145,29 @@ button:hover {
 .menu-navegacion a:hover {
     color: #ff79c6; /* Cambia a rosa al pasar el ratón */
 }
+
+.contenedor-principal {
+    display: flex; /* Pone los dos bloques en fila */
+    align-items: center; /* Centra verticalmente el texto y la imagen */
+    justify-content: space-between; /* Separa el texto a la izq y la imagen a la der */
+    background-color: #44475a;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.texto-izquierda {
+    flex: 1; /* Le dice que ocupe 1 parte del espacio */
+    padding-right: 20px; /* Un poco de espacio para que no se pegue a la imagen */
+}
+
+.imagen-derecha {
+    flex: 1; /* Le dice que ocupe 1 parte del espacio */
+    display: flex;
+    justify-content: center; /* Centra la imagen dentro de su bloque */
+}
+
+/* Estilo por si quieres que el h2 se vea bien en este fondo */
+.contenedor-principal h2 {
+    color: #ff79c6;
+}
